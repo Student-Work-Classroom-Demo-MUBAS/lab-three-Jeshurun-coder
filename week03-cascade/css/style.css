@@ -1,3 +1,8 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+
 /* Task 1 */
 p { color: black; }
 .intro { color: blue; }
@@ -38,4 +43,16 @@ h1, h2, h3 { font-family: Georgia, serif; }
   color: white;
   padding: 2px 8px;
   border-radius: 4px;
+}
+
+/* Task 4*/
+
+.box-demo {
+  width: 300px;
+  height: 150px;
+  padding: 20px;
+  border: 2px solid #1E2761;
+  border-radius: 8px;
+  margin: 1rem auto;
+  background-color: #F0F4FF;
 }
