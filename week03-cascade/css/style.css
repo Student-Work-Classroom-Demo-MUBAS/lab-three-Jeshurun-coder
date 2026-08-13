@@ -21,3 +21,21 @@ nav > ul { display: flex; }
 h2 ~ p { margin-left: 1rem; }
 p.intro { color: #0D9488; }
 h1, h2, h3 { font-family: Georgia, serif; }
+
+/* Tas 3*/
+.card {
+  position: relative;   
+  width: 250px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
